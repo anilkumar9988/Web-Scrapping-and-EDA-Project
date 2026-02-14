@@ -1,0 +1,450 @@
+brand,price,rating,processor,ram,storage,os,storage_type
+Lenovo,80990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,47990,4.7,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+ASUS,39990,4.3,Intel Core i3,8,512,Windows 11 Home,SSD
+Acer,24699,3.8,Intel Celeron,8,512,Windows 11 Home,SSD
+ASUS,32990,4.3,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+DELL,59890,4.2,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+Acer,47800,4.1,AMD Ryzen 7,16,1,Windows 11 Home,SSD
+Acer,29990,4.1,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+Lenovo,11990,4.0,MediaTek Kompanio 520,4,32,Chrome OS,SSD
+ASUS,45990,4.5,Intel Core i5,13,414,Windows 11 Home,SSD
+Acer,18590,3.8,Intel Celeron,8,128,Windows 11 Home,SSD
+ASUS,41990,4.3,Intel Core i3,16,512,Windows 11 Home,SSD
+Lenovo,35490,4.2,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Acer,39990,4.1,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+Acer,28990,3.9,Intel Celeron,12,512,Windows 11 Home,SSD
+DELL,40490,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+ASUS,35990,4.3,Intel Core i3,13,414,Windows 11 Home,SSD
+Lenovo,38800,4.2,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+ASUS,39990,4.3,Intel Core i3,16,512,Windows 11 H,SSD
+Acer,69990,4.3,Intel Core i7,16,512,Windows 11 Home,SSD
+Acer,22990,3.8,Intel Celeron,8,256,Windows 11 Home,SSD
+HP,45880,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+HP,66990,4.3,Intel Core i7,16,512,Windows 11 Home,SSD
+DELL,37990,4.1,Intel Core i5,8,512,Windows 11 Home,SSD
+Primebook,18990,4.4,Intel Core i5,8,128,Android,SSD
+DELL,41990,4.3,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+ASUS,41990,4.3,Intel Core i3,13,414,Windows 11 Home,SSD
+MSI,57990,4.4,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+Acer,30990,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+MOTOROLA,64990,4.5,Intel Core i5,16,1,Windows 11 Ho,SSD
+Acer,34990,4.3,Intel Core i3,16,512,Windows 11 Home,SSD
+walker,11990,3.7,Intel Celeron,4,128,Windows 11 Home,SSD
+HP,50990,4.5,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+HP,40890,4.0,AMD Ryzen 3,16,512,Windows 11 Home,SSD
+Acer,50990,4.3,Intel Core i5,16,512,Windows 11 Hom,SSD
+Acer,34990,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+Acer,27990,4.1,Intel Core i5,8,512,Windows 11 Home,SSD
+Lenovo,23990,3.9,MediaTek Kompanio 520,8,128,Chrome OS,SSD
+HP,37990,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+Lenovo,39990,4.1,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+ASUS,72990,4.4,Intel Core i9,16,512,Windows 11 Home,SSD
+Lenovo,65990,4.4,Intel Core i5,24,1,Windows 11 Home,SSD
+ASUS,62990,4.3,Intel Core i5,32,512,Windows 11 Home,SSD
+Acer,42990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,39990,4.3,Intel Core i3,8,512,Windows 11 Home,SSD
+Lenovo,57990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,40290,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+Acer,45990,4.1,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+MOTOROLA,80990,4.5,Intel Core i5,32,1,Windows 11 H,SSD
+HP,30990,4.1,Intel Core i5,8,512,Windows 11 Home,SSD
+Acer,47990,4.1,AMD Ryzen 7,16,1,Windows 11 Home,SSD
+Acer,26990,3.9,Intel Celeron,8,256,Windows 11 Home,SSD
+ASUS,70990,4.3,Intel Core i7,32,512,Windows 11 Home,SSD
+Lenovo,12990,3.9,MediaTek Kompanio 528,4,64,Chrome OS,SSD
+Acer,17990,3.8,Intel Celeron,8,64,Chrome OS,SSD
+DELL,32999,4.3,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+ASUS,58990,4.4,Intel Core i5,13,414,Windows 11 Home,SSD
+Lenovo,69990,4.1,Intel Core i5,16,1,Windows 11 Home,SSD
+Acer,41990,4.1,AMD Ryzen 5,16,1,Windows 11 Home,SSD
+DELL,73990,4.3,Intel Core i5,16,414,Windows 11 Home,SSD
+ASUS,43990,4.2,Intel Core i5,16,512,Windows 11 H,SSD
+ASUS,16990,3.9,Intel Celeron,4,64,Chrome OS,SSD
+Samsung,57499,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+Samsung,48290,3.2,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,55990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,79990,4.3,Intel Core i7,16,512,Windows 11 Home,SSD
+Acer,28990,3.9,Intel Celeron,8,512,Windows 11 Home,SSD
+Acer,29990,4.1,AMD Ryzen 3,8,256,Windows 11 Home,SSD
+DELL,38990,4.6,Intel Core i5,8,512,Windows 11 Home,SSD
+Primebook,15990,4.4,Intel Core i5,6,128,Android,SSD
+DELL,39990,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+Acer,59990,4.0,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,27990,3.9,Intel Celeron,8,512,Windows 11 Home,SSD
+HP,40280,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+HP,55990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,22990,3.9,Intel Celeron,12,256,Windows 11 Home,SSD
+Lenovo,16990,3.9,MediaTek Kompanio 520,4,128,Chrome OS,SSD
+Lenovo,94990,4.3,Intel Core i7,24,512,Windows 11 Home,SSD
+DELL,48990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,27990,3.7,Intel Celeron,8,512,Windows 11 Home,SSD
+HP,63990,4.4,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+HP,53490,4.2,Intel Core i5,12,512,Windows 11 Home,SSD
+Lenovo,67990,4.4,Intel Core i5,16,1,Windows 11 Home,SSD
+HP,31990,4.2,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+ASUS,74250,4.4,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+Lenovo,26990,4.0,Intel Celeron,8,512,Windows 11 Home,SSD
+ASUS,32990,4.2,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+ASUS,17990,4.0,Intel Celeron,4,64,Chrome OS,SSD
+ASUS,41990,4.2,AMD Ryzen 5,13,414,Windows 11 Home,SSD
+Lenovo,50947,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+GIGABYTE,79990,4.5,Intel Core i7,16,512,Windows 11 Home,SSD
+MSI,37990,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+Acer,32990,4.3,Intel Core i3,8,512,Windows 11 Home,SSD
+HP,38990,4.2,Intel Core i3,8,512,Windows 11 Pro,SSD
+HP,59990,3.9,Intel Core i5,16,1,Windows 11 Home,SSD
+Acer,44990,4.1,AMD Ryzen 5,16,1,Windows 11 Home,SSD
+ASUS,37990,4.1,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+HP,79990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+MOTOROLA,60990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,45800,4.3,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Acer,18990,3.8,Intel Celeron,8,128,Chrome OS,SSD
+HP,37990,4.2,Intel Core i5,8,512,Windows 11 Home,SSD
+HP,35400,4.1,AMD Ryzen 3,8,512,Windows 11 Pro,SSD
+DELL,43199,3.2,Intel Core i3,16,512,Windows 11 Home,SSD
+HP,94990,4.5,AMD Ryzen 7,24,1,Windows 11 Home,SSD
+Acer,34990,4.0,Intel Core i3,8,512,Windows 11 Home,SSD
+MOTOROLA,84990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,36990,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+HP,19990,3.9,Intel Celeron,4,64,Chrome OS,SSD
+HP,19990,4.1,Intel Celeron,4,64,Chrome OS,SSD
+Lenovo,86990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,43990,4.0,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+Lenovo,91990,4.6,AMD Ryzen 7,24,512,Windows 11 Home,SSD
+Lenovo,36999,4.2,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+DELL,67990,4.2,Intel Core i7,16,512,Windows 11 Home,SSD
+ASUS,41990,4.1,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+Acer,34990,3.9,AMD Ryzen 3,16,512,Windows 11 Home,SSD
+HP,34490,4.3,Intel Core i3,8,512,Windows 11 Home,SSD
+ASUS,39990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,64990,4.1,AMD Ryzen 7,16,414,Windows 11 Home,SSD
+DELL,43990,4.0,Intel Core i3,16,512,Windows 11 Home,SSD
+MOTOROLA,64990,4.4,Intel Core i5,16,1,Windows 11 Home,SSD
+Lenovo,59390,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+Prittec,18000,4.0,Intel Celeron,8,256,Windows 11 Home,SSD
+Lenovo,58990,4.2,Intel Core i5,12,512,Windows 11 Home,SSD
+ASUS,74990,4.2,Intel Core i7,32,512,Windows 11 Home,SSD
+ASUS,64990,4.2,Intel Core i5,32,512,Windows 11 Home,SSD
+HP,70990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,29490,4.0,Intel Celeron,8,512,Windows 11 Home,SSD
+Lenovo,109,3.8,Intel Core i7,16,512,Windows 11 Pro,SSD
+DELL,62999,4.2,Intel Core i5,16,1,Windows 11,SSD
+HP,11990,3.7,Intel Core i5,4,32,Chrome OS,SSD
+HP,38990,4.1,Intel Core i3,8,512,Windows 11 Home,SSD
+HP,48990,4.7,Intel Core i5,8,512,Windows 11 Home,SSD
+MSI,66990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,54750,4.3,Intel Core i5,13,414,Windows 11 Home,SSD
+ASUS,30990,4.3,Intel Core i3,8,512,Windows 11 Ho,SSD
+Acer,61990,4.4,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+MSI,103,4.5,AMD Ryzen 7,16,1,Windows 11 Home,SSD
+DELL,50990,4.2,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+Acer,54990,3.8,Intel Core i5,16,512,Windows 11 Home,SSD
+MSI,62990,4.3,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+Lenovo,52250,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,54990,4.2,Intel Core i5,16,512,Windows 11 H,SSD
+ASUS,32590,4.2,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+MSI,61990,4.3,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Lenovo,57990,4.3,Intel Core i5,12,512,Windows 11 Home,SSD
+Apple,114,4.7,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,23990,4.1,Intel Celeron,8,128,Chrome OS,SSD
+Lenovo,72990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+MSI,63990,4.3,Intel Core i7,8,512,Windows 11 Home,SSD
+Apple,138,5.0,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,31690,4.1,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+ASUS,54990,4.3,Intel Core i5,13,414,Windows 11 Home,SSD
+DELL,55999,4.1,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,39999,4.1,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+Acer,63990,4.3,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+Lenovo,71990,4.4,AMD Ryzen 5,24,512,Windows 11 Home,SSD
+Acer,46731,4.1,Intel Core i5,12,512,Windows 11 Home,SSD
+ASUS,43990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,39990,4.3,Intel Core i5,8,512,Windows 11 Ho,SSD
+HP,30980,4.0,Intel Core i5,8,256,Windows 11 Home,SSD
+HP,86990,4.3,Intel Core i5,24,512,Windows 11 Home,SSD
+MSI,76990,4.4,Intel Core i7,16,512,Windows 11 Home,SSD
+ASUS,37990,4.2,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Lenovo,109,4.2,Intel Core i5,32,1,Windows 11 Home,SSD
+ASUS,21990,3.8,Intel Celeron,4,64,Chrome OS,SSD
+DELL,39599,4.1,Intel Core i3,8,512,Windows 11 Home,SSD
+Acer,37999,3.9,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+DELL,42761,3.0,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Acer,54900,4.1,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,60990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,52990,4.3,Intel Core i5,8,512,Windows 11 Home,SSD
+Lenovo,51990,4.1,Intel Core i5,16,512,Windows 11 Pro,SSD
+Acer,54990,4.1,Intel Core i5,16,512,Windows 11 Home,SSD
+MSI,44990,4.2,Intel Core i5,8,512,Windows 11 Home,SSD
+HP,27990,4.2,Intel Celeron,8,256,Windows 11 Home,SSD
+HP,41990,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+ASUS,69990,4.2,Intel Core i5,16,414,Windows 11 Home,SSD
+ASUS,76490,4.4,AMD Ryzen 7,16,1,Windows 11 Home,SSD
+DELL,58490,4.2,Intel Core i5,16,1,Windows 11 Home,SSD
+Acer,51990,3.9,Intel Core i5,16,1,Windows 11 Home,SSD
+ASUS,18990,3.8,Intel Celeron,8,128,Chrome OS,SSD
+Acer,91990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,23990,3.8,Intel Celeron,4,128,Chrome OS,SSD
+DELL,51990,3.7,Intel Core i5,8,512,Windows 11 Home,SSD
+DELL,35990,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+HP,119,4.1,Intel Core i7,16,1,Windows 11 Home,SSD
+ASUS,28990,4.5,Intel Celeron,8,64,Chrome OS,SSD
+Thomson,37990,4.0,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,38980,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+ASUS,102,4.5,AMD Ryzen 7,16,1,Windows 11 Home,SSD
+Lenovo,60990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,73990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,33990,4.2,AMD Ryzen 3,8,512,Windows 11 Pro,SSD
+Lenovo,17990,3.4,Intel Celeron,4,64,Chrome OS,SSD
+ASUS,35990,3.8,Intel Core i3,8,512,Windows 11 Home,SSD
+Acer,101,4.4,Intel Core i7,16,1,Windows 11 Home,SSD
+Lenovo,35348,4.1,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+HP,39890,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+Acer,61200,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,59990,3.8,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+MSI,44990,4.4,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+ASUS,30990,4.3,Intel Core i3,8,512,Windows 11 Home,SSD
+ASUS,63990,4.7,Intel Core i5,13,414,Windows 11 Home,SSD
+Lenovo,51490,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,32990,4.0,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+MSI,34990,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+ASUS,57990,4.4,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+DELL,57990,4.1,Intel Core i5,8,512,Windows 11 Home,SSD
+Infinix,45990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Primebook,17990,4.2,Intel Core i5,4,64,Windows 11 Home,SSD
+Lenovo,39490,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+HP,36900,4.3,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+MSI,36990,4.4,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Acer,47690,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,35990,4.4,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+ASUS,68990,4.4,Intel Core i7,13,414,Windows 11 Home,SSD
+DELL,38990,4.0,Intel Core i3,8,512,Windows 11 Home,SSD
+Acer,54790,3.5,Intel Core i7,16,512,Windows 11 Home,SSD
+HP,61990,4.2,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+Acer,33500,4.1,Intel Core i3,8,512,Windows 11 Home,SSD
+DELL,39890,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+MSI,292,4.2,Intel Core i9,32,2,Windows 11 Home,SSD
+DELL,54990,4.3,Intel Core i5,8,512,Windows 11 Hom,SSD
+Samsung,72990,4.4,Intel Core i5,8,512,Windows 11 Home,SSD
+ASUS,66990,4.3,Intel Core i7,16,512,Windows 11 Home,SSD
+DELL,131,3.7,Intel Core i7,16,1,Windows 11 Home,SSD
+DELL,39990,4.4,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Lenovo,107,4.2,Intel Core i7,24,512,Windows 11 Home,SSD
+HP,58990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+MSI,47990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,112,4.3,AMD Ryzen 7,24,1,Windows 11 Home,SSD
+MSI,58990,4.5,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,67490,4.2,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+Lenovo,48490,4.2,Intel Core i5,8,512,Windows 11 Home,SSD
+Acer,48990,3.9,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,52990,4.2,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+HP,39778,3.9,Intel Core i3,8,512,Windows 11 Home,SSD
+ASUS,34990,3.9,Intel Celeron,8,512,Windows 11 Home,SSD
+Samsung,56590,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,42990,4.3,Intel Core i3,16,512,Windows 11 Pro,SSD
+HP,30990,4.0,Intel Celeron,8,512,Windows 11 Home,SSD
+Lenovo,184,4.2,Intel Core i7,32,1,Windows 11 Home,SSD
+Lenovo,72990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,53990,4.3,Intel Core i7,16,512,Windows 11 Ho,SSD
+MSI,71990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,35990,4.1,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Acer,47990,4.2,AMD Ryzen 5,16,1,Windows 11 Home,SSD
+ASUS,31050,4.2,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+MSI,64990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,60165,4.2,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+Acer,46990,4.1,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+HP,42063,4.2,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Lenovo,18990,3.6,Intel Celeron,8,128,Chrome OS,SSD
+Lenovo,38899,4.2,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Acer,52990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,43490,4.0,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Samsung,54990,4.4,Intel Core i5,16,512,Windows 11 Pro,SSD
+Samsung,129,4.3,Intel Core i7,16,1,Windows 11 Home,SSD
+HP,54974,4.7,AMD Ryzen 5,16,512,Windows 11 Pro,SSD
+ASUS,63990,4.4,Intel Core i5,13,414,Windows 11 Home,SSD
+Acer,37990,3.9,Intel Core i3,16,512,Windows 11 Home,SSD
+CHUWI,37990,4.0,Intel Core i3,12,512,Windows 11 Home,SSD
+DELL,55490,4.2,Intel Core i5,16,512,Windows 11 Ho,SSD
+Acer,49690,4.2,AMD Ryzen 5,16,512,Windows 11 Hom,SSD
+DELL,34990,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+Lenovo,51890,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,79990,4.2,Intel Core i7,16,512,Windows 11 Home,SSD
+ASUS,45990,4.0,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+Lenovo,48990,4.2,Intel Core i5,8,512,Windows 11 Pro,SSD
+DELL,56990,4.0,Intel Core i5,8,512,Windows 11 Home,SSD
+HP,65990,2.8,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+MSI,53990,4.2,Intel Core i7,16,1,Windows 11 Home,SSD
+DELL,75990,4.3,Intel Core i5,16,414,Windows 11 Home,SSD
+MSI,75400,4.1,Intel Core i7,16,512,Windows 11 Home,SSD
+HP,39999,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+Lenovo,35990,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+MSI,226,4.3,Intel Core i5,32,1,Windows 11 Home,SSD
+ASUS,68990,4.4,Intel Core i5,13,414,Windows 11 Home,SSD
+DELL,57990,4.2,Intel Core i5,8,512,Windows 11 Hom,SSD
+Lenovo,61900,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,44650,4.3,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+ASUS,40990,4.3,Intel Core i3,16,512,Windows 11 Home,SSD
+Lenovo,28990,4.0,Intel Celeron,8,256,Windows 11 Home,SSD
+Thomson,28990,3.6,Intel Core i3,8,512,Windows 11 Home,SSD
+ASUS,37390,4.3,Intel Core i3,8,512,Windows 11 Ho,SSD
+ASUS,65990,4.5,Intel Core i5,13,414,Windows 11 Home,SSD
+MSI,62990,3.8,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,49990,4.2,Intel Core i5,8,512,Windows 11 Home,SSD
+Lenovo,40998,4.1,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+MSI,84990,4.2,Intel Core i7,16,512,Windows 11 Home,SSD
+Lenovo,85990,4.4,Intel Core i5,16,1,Windows 11 Home,SSD
+ASUS,37990,4.3,Intel Core i3,8,512,Windows 11 Ho,SSD
+Acer,59990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,42490,4.0,Intel Core i3,16,512,Windows 11 Pro,SSD
+Samsung,107,1.6,Intel Core i5,16,512,Windows 11 Home,SSD
+CHUWI,41990,4.1,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,57990,3.8,Intel Core i5,8,512,Windows 11 Home,SSD
+Samsung,122,4.6,Intel Core i7,16,512,Windows 11 Home,SSD
+Acer,59990,4.2,Intel Core i7,16,512,Windows 11 Home,SSD
+Lenovo,64990,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,89990,4.6,Intel Core i7,16,512,Windows 11 Home,SSD
+Lenovo,82190,4.1,AMD Ryzen 7,16,1,Windows 11 Home,SSD
+Lenovo,58499,4.3,Intel Core i5,12,512,Windows 11 Home,SSD
+Dell,36990,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+Lenovo,39990,4.2,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+Lenovo,115,4.4,Intel Core i7,16,1,Windows 11 Home,SSD
+ASUS,37990,4.2,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+DELL,48990,3.7,Intel Core i5,8,512,Windows 11 Home,SSD
+MSI,91990,4.0,Intel Core i5,16,1,Windows 11 Home,SSD
+HP,57990,4.3,AMD Ryzen 5,16,1,Windows 11 Home,SSD
+HP,45990,4.2,Intel Core i5,32,512,Windows 11 Home,SSD
+HP,46990,4.0,AMD Ryzen 5,16,512,Windows 11 Pro,SSD
+Colorful,89990,4.2,Intel Core i7,16,512,Windows 11 Home,SSD
+ASUS,35990,3.9,Intel Core i3,8,512,Windows 11 Home,SSD
+DELL,59447,3.9,Intel Core i5,16,512,Windows 11 Home,SSD
+Acer,86231,4.2,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+DELL,55990,4.0,Intel Core i5,8,256,Windows 11 Home,SSD
+Lenovo,76990,4.3,Intel Core i5,24,512,Windows 11 Home,SSD
+Lenovo,34000,4.3,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+HP,54990,4.2,AMD Ryzen 7,16,512,Windows 11 Home,SSD
+MSI,46150,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,45990,4.2,Intel Core i5,32,512,Windows 11 Pro,SSD
+ASUS,69999,4.2,Intel Core i5,13,414,Windows 11 Home,SSD
+ASUS,73989,4.3,Intel Core i7,16,512,Windows 11,SSD
+HP,52990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,56490,4.2,Intel Core i5,8,512,Windows 11 Home,SSD
+Samsung,114,4.6,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,36890,3.9,AMD Ryzen 3,16,512,Windows 11 Home,SSD
+ASUS,52698,4.0,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,37998,4.2,AMD Ryzen 3,8,512,Windows 11 Home,SSD
+ASUS,46990,3.1,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,43990,4.2,Intel Core i3,16,414,Windows 11 Home,SSD
+DELL,70990,4.2,Intel Core i7,16,512,Windows 11 Home,SSD
+DELL,122,4.0,Intel Core i5,16,1,Windows 11 Home,SSD
+Acer,34890,4.2,AMD Ryzen 3,8,414,Windows 11 Home,SSD
+HP,46999,4.3,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+HP,38990,4.2,Intel Core i3,8,512,DOS,SSD
+HP,34990,4.0,Intel Celeron,8,256,Windows 11 Pro,SSD
+Lenovo,36999,4.2,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+HP,39990,4.2,Intel Core i3,16,512,Windows 11 Pro,SSD
+ASUS,33800,4.0,Intel Celeron,8,512,Windows 11 Home,SSD
+Lenovo,83990,4.2,Intel Core i7,16,512,Windows 11 Home,SSD
+ASUS,66117,4.2,Intel Core i5,13,414,Windows 11 Home,SSD
+ASUS,113,4.7,Intel Core i5,16,1,Windows 11 Home,SSD
+HP,35990,4.2,AMD Ryzen 3,16,512,Windows 11 Home,SSD
+Acer,51990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,77999,3.9,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,32990,3.7,Intel Core i5,8,512,Windows 11 Home,SSD
+Apple,319,4.8,Intel Core i5,36,1,Windows 11 Home,SSD
+Apple,372,4.2,Intel Core i5,48,1,Windows 11 Home,SSD
+Lenovo,41460,4.1,Intel Core i3,8,512,Windows 11 Home,SSD
+HP,35990,4.2,AMD Ryzen 5,8,512,Windows 11 Pro,SSD
+HP,33107,3.8,Intel Celeron,8,512,Windows 11 Home,SSD
+DELL,46900,3.6,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+ASUS,35990,3.8,Intel Core i3,8,512,Windows 11 Home,SSD
+Lenovo,39500,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+HP,36990,4.3,Intel Core i3,8,512,Windows 10 Home,SSD
+DELL,46800,4.1,Intel Core i3,8,512,Windows 11 Hom,SSD
+Acer,104,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,42490,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+Apple,349,4.2,Intel Core i5,36,1,Windows 11 Home,SSD
+Apple,298,4.2,Intel Core i5,36,1,Windows 11 Home,SSD
+ASUS,63990,4.2,Intel Core i5,13,414,Windows 11 Home,SSD
+ASUS,37990,3.9,Intel Core i3,8,512,Windows 11 Home,SSD
+Acer,42990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,48990,4.2,Intel Core i5,8,512,Windows 11 Home,SSD
+HP,38990,4.0,AMD Ryzen 3,16,512,Windows 11 Pro,SSD
+MSI,134,4.7,Intel Core i7,16,1,Windows 11 Home,SSD
+ASUS,189,4.4,AMD Ryzen 9,16,1,Windows 11 Home,SSD
+Lenovo,50690,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,48490,4.2,Intel Core i5,8,512,Windows 11 Home,SSD
+HP,68990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,158,4.8,Intel Core i9,24,1,Windows 11 Home,SSD
+DELL,57990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Apple,195,4.6,Intel Core i5,24,1,Windows 11 Home,SSD
+ASUS,45900,4.3,Intel Core i3,16,512,Windows 11 H,SSD
+Acer,59990,4.5,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,39421,4.5,Intel Core i3,8,512,Windows 11 Home,SSD
+Acer,45490,4.1,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,35990,4.0,Intel Core i5,8,256,Windows 11 Home,SSD
+Samsung,87990,4.5,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,42990,4.2,Intel Core i5,16,512,Windows 11 Pro,SSD
+HP,36555,4.3,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+DELL,39990,4.1,Intel Core i3,8,512,Windows 11 Home,SSD
+Apple,186,4.9,Intel Core i5,18,512,Windows 11 Home,SSD
+HP,79990,3.8,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,39490,3.9,Intel Core i3,8,512,Windows 11 Home,SSD
+HP,59499,4.5,Intel Core i5,13,414,Windows 11 Home,SSD
+HP,38990,4.2,Intel Core i3,16,512,Windows 11 Home,SSD
+MSI,58990,3.9,Intel Core i7,16,512,Windows 11 Home,SSD
+Lenovo,74990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,44910,4.2,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+DELL,56990,4.2,Intel Core i5,8,512,Windows 11 Hom,SSD
+Acer,51990,4.2,Intel Core i5,8,512,Windows 11 Home,SSD
+HP,41990,3.8,AMD Ryzen 5,8,512,Windows 11 Home,SSD
+HP,74990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,45190,4.2,Intel Core i5,16,1,Windows 11 Home,SSD
+MSI,49990,4.4,Intel Core i5,8,512,Windows 11 Home,SSD
+HP,71799,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+Lenovo,74599,4.3,Intel Core i5,12,512,Windows 11 Home,SSD
+HP,38690,4.2,Intel Core i5,8,512,Windows 11 Pro,SSD
+DELL,54990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,56990,4.2,Intel Core i5,8,512,Windows 11 Ho,SSD
+HP,139,4.8,Intel Core i7,16,1,Windows 11 Home,SSD
+Acer,33850,4.3,Intel Core i3,8,512,Windows 11 Home,SSD
+ASUS,64990,4.4,Intel Core i5,13,414,Windows 11 Home,SSD
+Lenovo,54990,3.8,AMD Ryzen 5,16,512,Windows 11 Home,SSD
+ASUS,22049,3.8,Intel Celeron,4,64,Chrome OS,SSD
+Acer,47600,5.0,Intel Core i5,16,512,Windows 11 Home,SSD
+DELL,57990,4.2,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,69990,4.8,Intel Core i5,16,512,Windows 11 Home,SSD
+HP,30700,4.0,Intel Core i5,8,256,Windows 11 Home,SSD
+Acer,57990,4.1,Intel Core i5,16,1,Windows 11 Home,SSD
+ASUS,53700,4.3,Intel Core i5,13,414,Windows 11 Home,SSD
+HP,41990,3.6,Intel Core i3,16,512,Windows 11 Pro,SSD
+ASUS,68790,4.4,Intel Core i7,13,414,Windows 11 Home,SSD
+HP,44990,4.2,Intel Core i5,24,512,Windows 11 Home,SSD
+Acer,59990,3.7,Intel Core i7,16,1,Windows 11 Home,SSD
+Lenovo,53215,4.1,Intel Core i5,16,512,Windows 11 Home,SSD
+Apple,135,5.0,Intel Core i5,16,512,Windows 11 Home,SSD
+Samsung,92199,4.5,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,55950,4.0,Intel Core i5,16,512,Windows 11 Home,SSD
+MSI,122,4.5,Intel Core i7,16,1,Windows 10 Home,SSD
+ASUS,69773,4.4,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,199,5.0,Intel Core i7,32,1,Windows 11 Home,SSD
+ASUS,55992,4.0,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,55990,4.2,Intel Core i5,16,512,Windows 11 H,SSD
+Lenovo,109,4.1,Intel Core i7,16,512,Windows 11 Home,SSD
+ASUS,49800,4.2,Intel Core i5,8,512,Windows 11 Ho,SSD
+Lenovo,28780,4.1,Intel Celeron,8,256,Windows 11 Home,SSD
+DELL,46868,4.0,Intel Core i3,8,512,Windows 11 Hom,SSD
+HP,67990,4.0,Intel Core i5,8,512,Windows 11 Home,SSD
+ASUS,89990,4.2,Intel Core i5,13,414,Windows 11 Home,SSD
+DELL,43500,4.2,Intel Core i3,8,512,Windows 11 Home,SSD
+HP,32990,3.6,AMD Ryzen 3,8,512,DOS,SSD
+Infinix,119,4.1,Intel Core i7,32,1,Windows 11 Home,SSD
+DELL,38990,3.5,Intel Core i3,8,512,Windows 11 Home,SSD
+Acer,73990,4.3,Intel Core i7,16,512,Windows 11 Home,SSD
+ASUS,57790,4.2,Intel Core i5,16,512,Windows 11 H,SSD
+ASUS,199,4.2,Intel Core i9,16,1,Windows 11 Home,SSD
+HP,72990,4.3,Intel Core i5,16,512,Windows 11 Home,SSD
+ASUS,57339,4.2,Intel Core i5,8,512,Windows 11 Ho,SSD
+HP,30990,4.0,Intel Core i5,4,256,DOS,SSD
+Acer,54990,4.0,Intel Core i5,16,512,Windows 11 Home,SSD
+MSI,41990,4.4,Intel Core i5,8,512,Windows 11 Home,SSD
+Apple,372,4.0,Intel Core i5,48,1,Windows 11 Home,SSD
+MSI,77990,4.2,AMD Ryzen 7,16,1,Windows 11 Home,SSD
